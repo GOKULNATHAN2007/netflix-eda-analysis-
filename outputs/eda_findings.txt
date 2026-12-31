@@ -1,0 +1,17 @@
+NETFLIX-THEMED EDA: AUTOMATED FINDINGS
+======================================
+Dataset rows after duplicate removal: 800
+Movies: 546
+TV Shows: 254
+Most common genre in sample: Drama
+Most common country in sample: United States
+Average simulated audience score: 67.95
+Average simulated engagement index: 60.03
+Correlation between simulated audience score and engagement index: 0.60
+
+Interpretation:
+- The content-type count shows the mix of movies and TV shows in this sample.
+- Genre and country counts identify the most represented categories in this sample.
+- The correlation coefficient describes a linear association between two simulated numeric fields.
+- Correlation does not prove causation.
+- These findings describe only this synthetic teaching dataset, not actual Netflix content or audience behaviour.

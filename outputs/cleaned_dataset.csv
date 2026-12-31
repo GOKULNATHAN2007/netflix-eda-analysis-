@@ -1,0 +1,801 @@
+show_id,title,type,genre,country,release_year,year_added,rating,runtime_minutes,seasons,audience_score,engagement_index
+S0001,Sample Title 001,TV Show,Animation,United Kingdom,2000,2015,R,,1.0,74.7,69.1
+S0002,Sample Title 002,Movie,Drama,South Korea,2016,2021,PG,101.0,,67.1,55.3
+S0003,Sample Title 003,TV Show,Thriller,South Korea,2019,2023,TV-14,,6.0,68.2,52.2
+S0004,Sample Title 004,TV Show,Romance,Spain,2001,2021,TV-PG,,6.0,77.9,92.3
+S0005,Sample Title 005,Movie,Comedy,South Korea,1994,2019,PG,109.0,,57.1,49.3
+S0006,Sample Title 006,TV Show,Comedy,United States,2022,2024,TV-PG,,4.0,68.6,61.8
+S0007,Sample Title 007,TV Show,Family,United Kingdom,1995,2019,PG,,3.0,63.3,45.0
+S0008,Sample Title 008,TV Show,Comedy,United States,2011,2023,R,,2.0,44.2,50.9
+S0009,Sample Title 009,Movie,Documentary,India,1998,2020,R,94.0,,54.2,46.0
+S0010,Sample Title 010,Movie,Documentary,Spain,1994,2015,TV-PG,138.0,,91.5,67.2
+S0011,Sample Title 011,Movie,Unknown,Japan,2017,2021,TV-PG,116.0,,73.8,72.6
+S0012,Sample Title 012,TV Show,Romance,France,1995,2015,PG-13,,3.0,48.1,55.9
+S0013,Sample Title 013,Movie,Romance,India,2014,2026,TV-MA,111.0,,44.9,55.3
+S0014,Sample Title 014,TV Show,Comedy,United Kingdom,2014,2022,TV-MA,,7.0,66.3,43.9
+S0015,Sample Title 015,Movie,Romance,India,1992,2019,TV-14,84.0,,91.4,87.7
+S0016,Sample Title 016,Movie,Drama,United States,1996,2020,TV-MA,105.0,,65.2,48.6
+S0017,Sample Title 017,Movie,Drama,United States,2018,2022,TV-14,105.0,,87.6,83.2
+S0018,Sample Title 018,Movie,Action,United Kingdom,2008,2018,TV-MA,75.0,,73.3,72.2
+S0019,Sample Title 019,TV Show,Family,United States,1994,2018,TV-PG,,1.0,75.1,69.0
+S0020,Sample Title 020,Movie,Drama,Spain,2025,2025,TV-MA,98.0,,48.0,43.9
+S0021,Sample Title 021,TV Show,Drama,United States,1999,2018,R,,5.0,82.1,68.3
+S0022,Sample Title 022,Movie,Action,United States,1990,2024,PG-13,115.0,,63.0,54.1
+S0023,Sample Title 023,TV Show,Romance,South Korea,2023,2023,TV-14,,3.0,80.9,66.7
+S0024,Sample Title 024,TV Show,Drama,United States,1990,2024,PG,,8.0,55.8,52.9
+S0025,Sample Title 025,TV Show,Documentary,Spain,2009,2019,TV-PG,,1.0,70.7,43.5
+S0026,Sample Title 026,Movie,Thriller,Unknown,2025,2025,PG,60.0,,73.3,73.1
+S0027,Sample Title 027,Movie,Comedy,United States,2010,2016,TV-PG,94.0,,65.7,58.8
+S0028,Sample Title 028,Movie,Drama,Japan,2011,2019,R,129.0,,74.1,59.0
+S0029,Sample Title 029,Movie,Drama,United Kingdom,2003,2024,PG,68.0,,64.0,53.8
+S0030,Sample Title 030,TV Show,Documentary,South Korea,1994,2018,TV-MA,,2.0,58.3,59.5
+S0031,Sample Title 031,TV Show,Documentary,Canada,2010,2016,TV-PG,,1.0,92.1,63.4
+S0032,Sample Title 032,TV Show,Animation,Japan,2022,2022,PG,,7.0,83.7,47.4
+S0033,Sample Title 033,Movie,Thriller,United Kingdom,1993,2016,TV-14,105.0,,56.6,59.1
+S0034,Sample Title 034,Movie,Thriller,India,2021,2021,PG-13,76.0,,76.5,69.1
+S0035,Sample Title 035,Movie,Family,Japan,2004,2020,R,141.0,,56.9,53.8
+S0036,Sample Title 036,Movie,Documentary,France,2009,2021,TV-MA,103.0,,50.2,42.3
+S0037,Sample Title 037,Movie,Documentary,United Kingdom,1995,2022,PG,106.0,,83.5,68.4
+S0038,Sample Title 038,Movie,Family,Japan,2012,2023,TV-14,135.0,,42.4,35.9
+S0039,Sample Title 039,Movie,Comedy,India,1996,2025,TV-MA,120.0,,81.9,57.6
+S0040,Sample Title 040,Movie,Thriller,South Korea,1999,2015,TV-14,86.0,,64.2,52.1
+S0041,Sample Title 041,Movie,Thriller,France,2015,2019,Unknown,91.0,,64.8,66.8
+S0042,Sample Title 042,TV Show,Drama,United States,1991,2015,TV-14,,7.0,74.1,60.1
+S0043,Sample Title 043,TV Show,Documentary,United States,2006,2015,R,,1.0,76.7,60.5
+S0044,Sample Title 044,Movie,Drama,United Kingdom,2011,2017,PG,60.0,,55.6,72.6
+S0045,Sample Title 045,TV Show,Drama,India,1994,2022,TV-MA,,2.0,78.8,68.6
+S0046,Sample Title 046,TV Show,Documentary,United Kingdom,2000,2025,PG,,1.0,69.7,64.4
+S0047,Sample Title 047,Movie,Comedy,United States,2002,2024,TV-14,141.0,,49.2,48.8
+S0048,Sample Title 048,Movie,Romance,India,2013,2022,PG,109.0,,65.5,54.1
+S0049,Sample Title 049,TV Show,Animation,United Kingdom,2025,2025,TV-14,,6.0,88.7,50.2
+S0050,Sample Title 050,Movie,Romance,United Kingdom,2020,2020,TV-MA,90.0,,93.1,80.6
+S0051,Sample Title 051,Movie,Comedy,Japan,1996,2025,PG,63.0,,78.8,69.5
+S0052,Sample Title 052,Movie,Comedy,Japan,1990,2025,PG,81.0,,50.1,50.9
+S0053,Sample Title 053,TV Show,Comedy,Japan,1991,2016,TV-PG,,6.0,75.4,62.7
+S0054,Sample Title 054,Movie,Drama,South Korea,2011,2020,PG,154.0,,80.8,73.0
+S0055,Sample Title 055,TV Show,Family,United Kingdom,1995,2024,PG-13,,5.0,78.9,51.5
+S0056,Sample Title 056,TV Show,Documentary,United Kingdom,1998,2020,TV-14,,4.0,79.8,60.6
+S0057,Sample Title 057,Movie,Comedy,United Kingdom,2020,2025,TV-14,95.0,,73.4,52.8
+S0058,Sample Title 058,Movie,Romance,United States,2021,2026,R,84.0,,66.9,76.0
+S0059,Sample Title 059,Movie,Documentary,United States,2020,2020,PG-13,150.0,,58.9,64.4
+S0060,Sample Title 060,Movie,Drama,United Kingdom,1999,2015,PG-13,101.0,,39.5,28.0
+S0061,Sample Title 061,Movie,Drama,Canada,2012,2019,TV-14,152.0,,73.1,49.3
+S0062,Sample Title 062,Movie,Action,Japan,2011,2017,PG-13,136.0,,70.8,60.7
+S0063,Sample Title 063,Movie,Romance,United States,1996,2020,TV-14,67.0,,76.4,60.1
+S0064,Sample Title 064,TV Show,Drama,United Kingdom,2009,2022,TV-MA,,1.0,47.9,39.6
+S0065,Sample Title 065,Movie,Animation,United States,2008,2020,TV-MA,90.0,,77.7,82.5
+S0066,Sample Title 066,Movie,Animation,South Korea,2004,2017,R,103.0,,98.0,76.9
+S0067,Sample Title 067,Movie,Romance,Canada,2017,2018,PG-13,104.0,,69.2,65.4
+S0068,Sample Title 068,Movie,Comedy,United Kingdom,2014,2023,TV-MA,171.0,,67.1,54.0
+S0069,Sample Title 069,Movie,Drama,United Kingdom,2009,2015,R,81.0,,72.6,69.2
+S0070,Sample Title 070,Movie,Animation,India,2016,2017,TV-MA,110.0,,98.0,70.7
+S0071,Sample Title 071,Movie,Comedy,India,2017,2025,TV-MA,119.0,,52.6,51.1
+S0072,Sample Title 072,Movie,Action,Canada,2010,2016,TV-MA,105.0,,71.0,67.4
+S0073,Sample Title 073,TV Show,Thriller,Japan,1999,2019,PG-13,,6.0,56.0,40.5
+S0074,Sample Title 074,Movie,Drama,India,2017,2017,TV-PG,82.0,,59.8,71.3
+S0075,Sample Title 075,Movie,Romance,India,2015,2016,TV-14,107.0,,67.3,61.9
+S0076,Sample Title 076,Movie,Family,United States,2025,2025,TV-14,116.0,,88.2,81.2
+S0077,Sample Title 077,Movie,Thriller,United States,1995,2021,TV-14,112.0,,95.0,63.1
+S0078,Sample Title 078,Movie,Documentary,United States,2005,2017,PG-13,118.0,,74.7,55.3
+S0079,Sample Title 079,Movie,Animation,India,2023,2023,PG,136.0,,62.4,47.6
+S0080,Sample Title 080,TV Show,Action,France,2008,2016,TV-14,,6.0,98.0,76.4
+S0081,Sample Title 081,Movie,Thriller,India,2023,2023,R,107.0,,61.6,58.3
+S0082,Sample Title 082,Movie,Romance,United States,1990,2025,TV-PG,79.0,,59.4,52.6
+S0083,Sample Title 083,TV Show,Thriller,United States,1991,2017,TV-PG,,5.0,41.4,39.5
+S0084,Sample Title 084,Movie,Comedy,India,2018,2018,R,100.0,,88.9,58.6
+S0085,Sample Title 085,Movie,Drama,Canada,2002,2019,PG,111.0,,82.5,66.7
+S0086,Sample Title 086,Movie,Comedy,India,2008,2019,TV-PG,94.0,,98.0,69.9
+S0087,Sample Title 087,TV Show,Action,South Korea,2005,2017,PG,,5.0,47.2,45.1
+S0088,Sample Title 088,Movie,Action,South Korea,2004,2015,TV-14,79.0,,89.9,84.4
+S0089,Sample Title 089,Movie,Action,United States,2023,2023,TV-MA,69.0,,69.1,60.4
+S0090,Sample Title 090,Movie,Documentary,United Kingdom,1993,2019,TV-MA,100.0,,80.1,77.5
+S0091,Sample Title 091,Movie,Romance,France,2017,2019,TV-PG,73.0,,43.3,44.7
+S0092,Sample Title 092,TV Show,Animation,India,2022,2022,R,,4.0,90.0,72.7
+S0093,Sample Title 093,Movie,Comedy,United States,2013,2026,TV-14,96.0,,79.8,65.4
+S0094,Sample Title 094,Movie,Thriller,Spain,2004,2022,PG-13,76.0,,67.4,45.1
+S0095,Sample Title 095,Movie,Thriller,Spain,1995,2020,TV-14,113.0,,77.7,77.8
+S0096,Sample Title 096,Movie,Action,United Kingdom,2014,2017,PG,121.0,,56.5,54.2
+S0097,Sample Title 097,Movie,Drama,United Kingdom,2006,2024,R,93.0,,59.3,63.4
+S0098,Sample Title 098,Movie,Romance,United States,1995,2025,TV-PG,95.0,,61.0,50.7
+S0099,Sample Title 099,Movie,Family,Canada,2002,2015,TV-14,117.0,,40.2,46.6
+S0100,Sample Title 100,TV Show,Thriller,India,2024,2026,PG-13,,3.0,80.9,58.6
+S0101,Sample Title 101,TV Show,Animation,United States,1999,2023,TV-MA,,8.0,85.9,79.8
+S0102,Sample Title 102,TV Show,Family,Japan,1996,2016,TV-PG,,5.0,57.5,58.7
+S0103,Sample Title 103,Movie,Comedy,France,2014,2024,R,124.0,,73.2,66.2
+S0104,Sample Title 104,TV Show,Action,Canada,1997,2016,R,,1.0,64.0,71.0
+S0105,Sample Title 105,TV Show,Documentary,United States,2023,2023,PG-13,,5.0,72.9,73.2
+S0106,Sample Title 106,TV Show,Family,United States,2020,2020,TV-14,,4.0,58.6,63.3
+S0107,Sample Title 107,Movie,Drama,France,2025,2025,TV-PG,135.0,,54.7,41.8
+S0108,Sample Title 108,Movie,Documentary,Spain,2022,2022,PG-13,114.0,,83.8,61.4
+S0109,Sample Title 109,Movie,Animation,United Kingdom,1998,2019,PG,127.0,,67.0,51.1
+S0110,Sample Title 110,TV Show,Comedy,Japan,1997,2016,TV-MA,,8.0,98.0,80.6
+S0111,Sample Title 111,Movie,Romance,India,2002,2017,TV-14,106.0,,68.7,62.5
+S0112,Sample Title 112,Movie,Documentary,India,2006,2025,PG,99.0,,54.1,41.8
+S0113,Sample Title 113,Movie,Family,United States,2021,2026,TV-MA,113.0,,86.4,67.2
+S0114,Sample Title 114,Movie,Animation,United States,2016,2024,TV-MA,98.0,,77.5,51.4
+S0115,Sample Title 115,Movie,Comedy,United States,2013,2016,PG,124.0,,78.9,65.0
+S0116,Sample Title 116,TV Show,Romance,Canada,2021,2024,TV-14,,4.0,85.9,53.8
+S0117,Sample Title 117,TV Show,Comedy,United States,2013,2023,TV-14,,6.0,58.2,60.9
+S0118,Sample Title 118,TV Show,Action,United States,2003,2021,R,,2.0,66.1,63.1
+S0119,Sample Title 119,Movie,Thriller,United Kingdom,2004,2016,TV-14,91.0,,65.4,76.6
+S0120,Sample Title 120,Movie,Romance,United States,2008,2026,TV-MA,100.0,,48.6,59.5
+S0121,Sample Title 121,Movie,Drama,United States,1993,2020,TV-MA,86.0,,64.0,55.0
+S0122,Sample Title 122,Movie,Comedy,United Kingdom,2016,2016,TV-MA,112.0,,88.0,77.0
+S0123,Sample Title 123,Movie,Thriller,India,2013,2017,TV-MA,89.0,,71.6,49.6
+S0124,Sample Title 124,Movie,Action,United Kingdom,2016,2019,PG,101.0,,47.8,42.8
+S0125,Sample Title 125,Movie,Documentary,Spain,2009,2015,TV-14,124.0,,44.7,53.1
+S0126,Sample Title 126,Movie,Drama,United States,2018,2018,TV-MA,90.0,,93.0,52.4
+S0127,Sample Title 127,Movie,Comedy,Spain,2024,2024,TV-MA,122.0,,66.6,59.6
+S0128,Sample Title 128,Movie,Animation,Spain,2010,2026,PG-13,123.0,,58.3,47.1
+S0129,Sample Title 129,Movie,Drama,Canada,2005,2016,TV-PG,128.0,,63.9,59.7
+S0130,Sample Title 130,Movie,Documentary,United Kingdom,1993,2021,PG-13,108.0,,45.8,40.9
+S0131,Sample Title 131,Movie,Family,United Kingdom,2018,2025,TV-MA,176.0,,89.3,74.0
+S0132,Sample Title 132,TV Show,Drama,United Kingdom,2022,2024,TV-14,,1.0,62.1,58.1
+S0133,Sample Title 133,Movie,Thriller,Japan,2015,2026,PG-13,112.0,,88.5,82.4
+S0134,Sample Title 134,Movie,Comedy,United States,2021,2021,TV-14,86.0,,68.8,61.0
+S0135,Sample Title 135,Movie,Animation,France,2021,2024,TV-PG,103.0,,89.4,63.3
+S0136,Sample Title 136,Movie,Thriller,United Kingdom,2018,2026,PG,136.0,,71.9,60.1
+S0137,Sample Title 137,TV Show,Animation,South Korea,2008,2018,PG-13,,8.0,80.8,54.3
+S0138,Sample Title 138,Movie,Drama,India,1993,2020,TV-PG,138.0,,78.8,69.1
+S0139,Sample Title 139,TV Show,Action,United States,1990,2021,TV-14,,8.0,77.3,70.1
+S0140,Sample Title 140,Movie,Romance,India,1997,2020,TV-MA,77.0,,73.2,85.2
+S0141,Sample Title 141,Movie,Comedy,India,2005,2018,TV-PG,116.0,,64.5,53.4
+S0142,Sample Title 142,Movie,Comedy,India,2016,2026,TV-PG,78.0,,96.7,71.1
+S0143,Sample Title 143,TV Show,Drama,India,2006,2026,TV-14,,1.0,54.4,49.3
+S0144,Sample Title 144,Movie,Family,United States,1990,2019,R,110.0,,68.1,62.6
+S0145,Sample Title 145,Movie,Thriller,United Kingdom,1997,2024,TV-14,117.0,,68.2,64.1
+S0146,Sample Title 146,Movie,Action,India,2025,2025,R,125.0,,74.0,62.8
+S0147,Sample Title 147,Movie,Thriller,France,2025,2025,PG,116.0,,61.6,67.5
+S0148,Sample Title 148,Movie,Action,United States,2003,2022,PG,117.0,,72.7,57.2
+S0149,Sample Title 149,Movie,Documentary,United States,2018,2020,R,83.0,,65.5,68.4
+S0150,Sample Title 150,Movie,Documentary,United States,2015,2016,PG,103.0,,44.3,54.8
+S0151,Sample Title 151,TV Show,Thriller,United Kingdom,2023,2023,R,,3.0,68.1,60.5
+S0152,Sample Title 152,TV Show,Drama,India,2021,2021,PG,,3.0,51.5,50.3
+S0153,Sample Title 153,Movie,Animation,Japan,2012,2017,TV-14,121.0,,42.0,70.7
+S0154,Sample Title 154,Movie,Romance,France,2004,2017,PG-13,88.0,,70.1,54.2
+S0155,Sample Title 155,Movie,Comedy,United States,2012,2026,PG-13,124.0,,75.3,66.6
+S0156,Sample Title 156,Movie,Action,Japan,2001,2016,R,129.0,,75.9,57.4
+S0157,Sample Title 157,Movie,Drama,United States,2002,2024,TV-MA,91.0,,76.5,80.5
+S0158,Sample Title 158,Movie,Family,United States,2011,2025,TV-14,118.0,,39.0,55.5
+S0159,Sample Title 159,TV Show,Animation,India,2010,2015,TV-PG,,7.0,47.6,45.3
+S0160,Sample Title 160,TV Show,Family,United States,2010,2022,TV-MA,,2.0,97.6,78.5
+S0161,Sample Title 161,Movie,Comedy,United Kingdom,2003,2021,R,108.0,,52.3,55.9
+S0162,Sample Title 162,TV Show,Drama,Japan,2004,2019,R,,4.0,77.2,60.1
+S0163,Sample Title 163,Movie,Drama,South Korea,1990,2023,PG-13,95.0,,57.7,62.8
+S0164,Sample Title 164,Movie,Drama,India,2011,2019,TV-MA,148.0,,69.2,64.6
+S0165,Sample Title 165,Movie,Drama,United Kingdom,2010,2020,TV-MA,71.0,,58.5,58.3
+S0166,Sample Title 166,Movie,Drama,India,2023,2023,TV-14,113.0,,76.4,64.0
+S0167,Sample Title 167,TV Show,Family,United States,2008,2024,TV-MA,,7.0,70.1,65.4
+S0168,Sample Title 168,TV Show,Drama,United States,2006,2022,TV-MA,,1.0,61.3,59.6
+S0169,Sample Title 169,Movie,Drama,Japan,1992,2019,TV-MA,112.0,,52.2,54.0
+S0170,Sample Title 170,TV Show,Romance,France,1997,2026,TV-14,,6.0,72.0,56.6
+S0171,Sample Title 171,Movie,Action,United States,2002,2024,TV-PG,84.0,,49.8,67.7
+S0172,Sample Title 172,Movie,Romance,United Kingdom,2003,2026,R,88.0,,74.4,54.0
+S0173,Sample Title 173,Movie,Action,South Korea,2003,2023,TV-MA,125.0,,98.0,77.9
+S0174,Sample Title 174,TV Show,Animation,Canada,2004,2019,R,,6.0,88.3,66.9
+S0175,Sample Title 175,Movie,Action,United Kingdom,2017,2024,TV-MA,116.0,,78.8,81.3
+S0176,Sample Title 176,Movie,Action,United Kingdom,1994,2018,PG-13,85.0,,66.7,51.9
+S0177,Sample Title 177,Movie,Thriller,Japan,2001,2018,TV-MA,112.0,,38.9,40.9
+S0178,Sample Title 178,TV Show,Documentary,Canada,1995,2020,TV-MA,,3.0,48.2,43.0
+S0179,Sample Title 179,TV Show,Comedy,United States,2001,2026,TV-MA,,6.0,87.2,72.2
+S0180,Sample Title 180,TV Show,Documentary,Spain,2014,2021,PG-13,,8.0,56.2,42.9
+S0181,Sample Title 181,TV Show,Drama,United States,1991,2019,PG-13,,7.0,57.5,51.6
+S0182,Sample Title 182,TV Show,Romance,Canada,2002,2020,PG-13,,6.0,65.5,40.1
+S0183,Sample Title 183,Movie,Comedy,United States,1990,2018,R,119.0,,52.1,55.6
+S0184,Sample Title 184,Movie,Drama,United States,2024,2024,PG,114.0,,49.6,47.8
+S0185,Sample Title 185,TV Show,Comedy,United States,2016,2019,PG,,3.0,67.2,46.8
+S0186,Sample Title 186,Movie,Romance,India,1998,2021,R,87.0,,54.6,64.3
+S0187,Sample Title 187,Movie,Comedy,India,1997,2019,R,127.0,,56.9,43.8
+S0188,Sample Title 188,Movie,Thriller,United States,1993,2018,PG-13,131.0,,56.3,62.5
+S0189,Sample Title 189,TV Show,Animation,India,2007,2026,TV-14,,8.0,75.8,57.8
+S0190,Sample Title 190,Movie,Drama,India,2017,2019,PG-13,145.0,,64.5,73.4
+S0191,Sample Title 191,TV Show,Romance,South Korea,2011,2015,TV-MA,,7.0,65.3,66.1
+S0192,Sample Title 192,Movie,Comedy,Spain,2021,2021,TV-PG,98.0,,77.0,55.6
+S0193,Sample Title 193,Movie,Drama,Japan,2002,2021,PG-13,135.0,,65.9,51.4
+S0194,Sample Title 194,TV Show,Thriller,United States,2000,2016,PG,,1.0,63.8,64.2
+S0195,Sample Title 195,Movie,Animation,United States,2007,2018,TV-PG,83.0,,75.1,61.4
+S0196,Sample Title 196,Movie,Comedy,Spain,1997,2016,PG-13,82.0,,78.0,63.6
+S0197,Sample Title 197,Movie,Action,United States,2025,2025,TV-PG,116.0,,65.8,71.1
+S0198,Sample Title 198,TV Show,Comedy,India,1996,2023,PG-13,,1.0,69.2,54.4
+S0199,Sample Title 199,Movie,Action,France,2007,2026,TV-MA,104.0,,56.3,56.2
+S0200,Sample Title 200,Movie,Action,France,2008,2019,TV-MA,129.0,,55.1,63.4
+S0201,Sample Title 201,TV Show,Action,India,1992,2025,TV-MA,,3.0,79.5,73.1
+S0202,Sample Title 202,TV Show,Action,Japan,2006,2017,TV-PG,,8.0,74.7,62.2
+S0203,Sample Title 203,Movie,Drama,India,2006,2024,PG-13,63.0,,74.8,61.1
+S0204,Sample Title 204,Movie,Thriller,South Korea,1999,2021,TV-14,111.0,,72.2,46.8
+S0205,Sample Title 205,Movie,Thriller,United States,1994,2024,PG-13,120.0,,68.7,51.4
+S0206,Sample Title 206,Movie,Thriller,United States,1991,2024,TV-14,71.0,,78.4,68.1
+S0207,Sample Title 207,Movie,Drama,United Kingdom,1990,2021,TV-PG,91.0,,82.0,65.7
+S0208,Sample Title 208,Movie,Documentary,United States,2007,2018,TV-PG,87.0,,81.7,67.4
+S0209,Sample Title 209,Movie,Documentary,Japan,1993,2021,TV-MA,105.0,,66.5,69.3
+S0210,Sample Title 210,Movie,Drama,India,2024,2024,PG,141.0,,88.8,59.3
+S0211,Sample Title 211,TV Show,Comedy,Spain,1998,2026,PG-13,,3.0,71.4,60.0
+S0212,Sample Title 212,Movie,Documentary,Canada,2013,2026,TV-MA,87.0,,77.5,66.6
+S0213,Sample Title 213,Movie,Thriller,India,2014,2017,TV-PG,117.0,,72.2,56.2
+S0214,Sample Title 214,TV Show,Comedy,South Korea,2007,2022,TV-MA,,6.0,71.7,75.1
+S0215,Sample Title 215,TV Show,Romance,United States,2021,2021,TV-14,,6.0,57.0,63.8
+S0216,Sample Title 216,TV Show,Action,India,1993,2023,TV-MA,,5.0,78.5,67.9
+S0217,Sample Title 217,Movie,Romance,United States,1998,2026,PG-13,112.0,,98.0,90.2
+S0218,Sample Title 218,Movie,Documentary,Canada,1999,2015,R,142.0,,62.4,44.6
+S0219,Sample Title 219,TV Show,Documentary,Canada,1994,2022,TV-14,,8.0,69.1,61.0
+S0220,Sample Title 220,Movie,Action,Spain,2000,2026,TV-MA,82.0,,61.3,60.9
+S0221,Sample Title 221,Movie,Family,Canada,2001,2025,TV-MA,123.0,,60.7,49.1
+S0222,Sample Title 222,Movie,Documentary,France,2017,2019,TV-PG,125.0,,91.2,73.7
+S0223,Sample Title 223,Movie,Action,United States,2000,2016,PG,112.0,,57.9,46.1
+S0224,Sample Title 224,TV Show,Action,Spain,2021,2026,TV-PG,,8.0,60.9,63.6
+S0225,Sample Title 225,Movie,Thriller,United Kingdom,2017,2026,R,109.0,,44.2,59.4
+S0226,Sample Title 226,TV Show,Drama,India,2022,2022,R,,4.0,56.6,57.9
+S0227,Sample Title 227,Movie,Action,United Kingdom,1993,2026,PG,108.0,,42.4,32.4
+S0228,Sample Title 228,Movie,Documentary,India,2025,2025,R,61.0,,77.5,56.2
+S0229,Sample Title 229,Movie,Family,United States,2012,2022,PG-13,103.0,,98.0,79.2
+S0230,Sample Title 230,Movie,Documentary,United States,2025,2025,TV-14,90.0,,62.5,58.3
+S0231,Sample Title 231,Movie,Documentary,United States,2002,2026,PG-13,79.0,,43.0,25.1
+S0232,Sample Title 232,Movie,Family,India,2024,2024,TV-MA,137.0,,81.5,77.9
+S0233,Sample Title 233,TV Show,Documentary,Spain,2011,2025,TV-14,,2.0,57.1,56.9
+S0234,Sample Title 234,Movie,Drama,United Kingdom,1992,2021,PG,104.0,,87.5,62.0
+S0235,Sample Title 235,TV Show,Drama,United Kingdom,2004,2015,TV-PG,,5.0,63.8,67.7
+S0236,Sample Title 236,TV Show,Drama,India,1994,2015,TV-MA,,6.0,58.5,50.2
+S0237,Sample Title 237,Movie,Drama,India,2023,2023,TV-MA,127.0,,65.3,53.2
+S0238,Sample Title 238,TV Show,Documentary,United States,2000,2023,TV-MA,,3.0,79.4,69.0
+S0239,Sample Title 239,Movie,Romance,Canada,1998,2016,PG,105.0,,64.6,75.1
+S0240,Sample Title 240,Movie,Thriller,United States,2009,2025,TV-14,124.0,,60.5,71.8
+S0241,Sample Title 241,TV Show,Drama,Japan,2005,2017,TV-14,,8.0,65.0,62.5
+S0242,Sample Title 242,TV Show,Action,South Korea,1993,2020,TV-MA,,4.0,48.9,56.2
+S0243,Sample Title 243,Movie,Drama,United Kingdom,2019,2019,TV-PG,96.0,,74.0,70.4
+S0244,Sample Title 244,Movie,Family,Canada,2020,2020,PG-13,102.0,,41.2,37.2
+S0245,Sample Title 245,Movie,Drama,United States,2016,2020,PG,94.0,,61.3,63.4
+S0246,Sample Title 246,TV Show,Action,Spain,2012,2015,PG,,5.0,79.4,59.1
+S0247,Sample Title 247,Movie,Comedy,Japan,2004,2021,TV-MA,147.0,,72.5,65.5
+S0248,Sample Title 248,Movie,Thriller,South Korea,2009,2024,PG,98.0,,76.9,62.6
+S0249,Sample Title 249,Movie,Documentary,Japan,2008,2026,R,111.0,,67.0,64.7
+S0250,Sample Title 250,Movie,Thriller,Canada,1995,2018,R,149.0,,85.5,69.5
+S0251,Sample Title 251,Movie,Comedy,France,1992,2025,TV-14,93.0,,81.9,39.2
+S0252,Sample Title 252,TV Show,Animation,India,1999,2025,TV-PG,,2.0,74.7,65.2
+S0253,Sample Title 253,Movie,Action,Canada,2006,2026,TV-PG,105.0,,81.9,72.6
+S0254,Sample Title 254,Movie,Thriller,South Korea,1995,2019,PG-13,144.0,,79.3,69.7
+S0255,Sample Title 255,Movie,Romance,India,1993,2025,TV-MA,122.0,,61.4,56.7
+S0256,Sample Title 256,TV Show,Family,Spain,2020,2021,TV-PG,,6.0,47.8,66.3
+S0257,Sample Title 257,TV Show,Comedy,India,2003,2015,TV-PG,,2.0,74.3,66.2
+S0258,Sample Title 258,Movie,Comedy,United Kingdom,2011,2018,R,91.0,,76.2,68.2
+S0259,Sample Title 259,Movie,Comedy,United States,2008,2023,R,107.0,,84.4,77.4
+S0260,Sample Title 260,Movie,Comedy,United States,2016,2016,TV-14,125.0,,54.0,57.6
+S0261,Sample Title 261,Movie,Action,Canada,2016,2020,TV-MA,105.0,,54.4,46.4
+S0262,Sample Title 262,TV Show,Family,India,2000,2024,TV-PG,,5.0,74.9,41.8
+S0263,Sample Title 263,Movie,Family,India,2020,2020,PG-13,99.0,,66.9,55.8
+S0264,Sample Title 264,Movie,Action,United States,2003,2020,TV-14,127.0,,39.7,54.7
+S0265,Sample Title 265,TV Show,Action,India,2020,2020,PG,,2.0,73.6,59.9
+S0266,Sample Title 266,Movie,Animation,South Korea,2004,2021,TV-MA,90.0,,40.2,55.3
+S0267,Sample Title 267,Movie,Family,Spain,1993,2017,TV-MA,90.0,,53.8,55.5
+S0268,Sample Title 268,Movie,Drama,United States,2017,2026,TV-14,113.0,,88.3,81.3
+S0269,Sample Title 269,Movie,Action,United Kingdom,1991,2015,PG-13,139.0,,95.4,70.3
+S0270,Sample Title 270,Movie,Romance,India,2017,2026,PG-13,130.0,,49.8,56.6
+S0271,Sample Title 271,Movie,Comedy,United Kingdom,1991,2024,TV-14,77.0,,63.1,62.9
+S0272,Sample Title 272,Movie,Documentary,India,1997,2025,PG-13,99.0,,68.6,74.4
+S0273,Sample Title 273,Movie,Family,India,2011,2025,PG-13,85.0,,94.7,57.3
+S0274,Sample Title 274,Movie,Family,India,2023,2023,R,99.0,,60.6,53.1
+S0275,Sample Title 275,TV Show,Animation,United Kingdom,2004,2026,R,,4.0,60.8,65.0
+S0276,Sample Title 276,Movie,Romance,India,1994,2022,TV-PG,74.0,,91.2,85.0
+S0277,Sample Title 277,Movie,Comedy,India,1998,2026,PG,69.0,,62.4,60.2
+S0278,Sample Title 278,Movie,Comedy,Canada,2022,2025,TV-14,87.0,,78.8,62.8
+S0279,Sample Title 279,TV Show,Action,South Korea,2016,2021,TV-PG,,8.0,45.8,57.4
+S0280,Sample Title 280,TV Show,Action,India,1993,2019,R,,4.0,65.4,67.2
+S0281,Sample Title 281,Movie,Action,South Korea,2003,2016,TV-14,115.0,,43.1,46.2
+S0282,Sample Title 282,Movie,Action,Canada,1999,2016,PG-13,131.0,,52.2,56.5
+S0283,Sample Title 283,Movie,Documentary,United States,1996,2019,PG,66.0,,80.6,76.9
+S0284,Sample Title 284,Movie,Thriller,United Kingdom,2020,2024,PG,131.0,,67.3,77.3
+S0285,Sample Title 285,Movie,Comedy,United States,2012,2021,PG-13,98.0,,63.2,65.1
+S0286,Sample Title 286,Movie,Comedy,South Korea,1996,2020,TV-MA,121.0,,56.8,56.0
+S0287,Sample Title 287,Movie,Drama,United States,2013,2017,TV-14,76.0,,64.7,58.6
+S0288,Sample Title 288,Movie,Drama,Japan,2004,2021,TV-MA,105.0,,72.5,67.6
+S0289,Sample Title 289,Movie,Animation,United States,1992,2022,PG,110.0,,82.7,66.2
+S0290,Sample Title 290,Movie,Documentary,India,2006,2026,R,130.0,,28.6,44.6
+S0291,Sample Title 291,TV Show,Comedy,France,1996,2023,PG-13,,3.0,55.5,45.5
+S0292,Sample Title 292,Movie,Thriller,India,1998,2022,PG,106.0,,70.4,73.4
+S0293,Sample Title 293,TV Show,Action,Canada,2021,2025,PG,,7.0,66.5,49.7
+S0294,Sample Title 294,Movie,Drama,France,2015,2020,PG,116.0,,74.1,59.5
+S0295,Sample Title 295,TV Show,Comedy,Canada,1994,2026,TV-MA,,4.0,72.0,63.3
+S0296,Sample Title 296,TV Show,Drama,United States,2020,2020,R,,4.0,63.4,76.4
+S0297,Sample Title 297,TV Show,Thriller,Canada,2010,2016,TV-PG,,1.0,60.1,53.2
+S0298,Sample Title 298,TV Show,Comedy,United States,2021,2021,PG,,3.0,64.3,52.9
+S0299,Sample Title 299,TV Show,Drama,India,2016,2016,TV-14,,8.0,85.2,63.4
+S0300,Sample Title 300,Movie,Drama,Canada,2002,2016,PG-13,69.0,,57.0,70.6
+S0301,Sample Title 301,TV Show,Action,Japan,2009,2025,TV-PG,,2.0,67.1,34.9
+S0302,Sample Title 302,Movie,Drama,United Kingdom,2009,2024,TV-MA,126.0,,70.8,52.8
+S0303,Sample Title 303,Movie,Romance,India,2015,2017,R,99.0,,91.4,95.0
+S0304,Sample Title 304,Movie,Drama,Canada,1998,2025,TV-MA,78.0,,63.5,63.9
+S0305,Sample Title 305,TV Show,Action,Japan,2001,2015,TV-PG,,4.0,82.4,57.1
+S0306,Sample Title 306,Movie,Documentary,India,1998,2018,TV-MA,79.0,,86.5,68.5
+S0307,Sample Title 307,Movie,Documentary,Spain,2000,2023,TV-MA,101.0,,67.0,60.8
+S0308,Sample Title 308,Movie,Drama,United States,1995,2018,TV-14,104.0,,64.8,66.8
+S0309,Sample Title 309,Movie,Romance,United States,1991,2023,TV-14,121.0,,63.1,75.0
+S0310,Sample Title 310,Movie,Animation,Japan,2023,2025,PG-13,91.0,,64.2,62.4
+S0311,Sample Title 311,Movie,Drama,France,1992,2015,TV-14,90.0,,80.8,61.5
+S0312,Sample Title 312,Movie,Drama,United States,2021,2021,PG-13,107.0,,71.5,69.3
+S0313,Sample Title 313,Movie,Animation,United States,1990,2026,R,127.0,,71.5,55.9
+S0314,Sample Title 314,Movie,Action,United States,2017,2021,R,155.0,,51.1,43.7
+S0315,Sample Title 315,Movie,Drama,Canada,2001,2021,TV-PG,72.0,,53.5,38.2
+S0316,Sample Title 316,Movie,Drama,United States,2008,2020,PG-13,112.0,,98.0,60.0
+S0317,Sample Title 317,Movie,Thriller,India,2000,2020,R,81.0,,65.3,51.3
+S0318,Sample Title 318,TV Show,Thriller,France,2007,2023,PG,,6.0,56.4,44.8
+S0319,Sample Title 319,Movie,Action,United States,2006,2021,TV-14,84.0,,89.5,73.1
+S0320,Sample Title 320,TV Show,Family,United Kingdom,2009,2016,PG,,2.0,72.2,51.7
+S0321,Sample Title 321,TV Show,Documentary,India,2004,2022,TV-PG,,5.0,76.7,36.2
+S0322,Sample Title 322,Movie,Comedy,South Korea,2009,2023,TV-14,103.0,,65.9,50.3
+S0323,Sample Title 323,Movie,Documentary,India,2019,2019,TV-14,112.0,,63.2,54.2
+S0324,Sample Title 324,Movie,Comedy,India,2005,2019,PG-13,116.0,,65.5,54.0
+S0325,Sample Title 325,TV Show,Comedy,United States,2003,2024,TV-14,,8.0,47.3,65.0
+S0326,Sample Title 326,Movie,Drama,South Korea,1994,2022,R,76.0,,66.7,54.5
+S0327,Sample Title 327,TV Show,Comedy,South Korea,2002,2016,TV-PG,,3.0,72.4,70.5
+S0328,Sample Title 328,Movie,Thriller,United States,1994,2015,R,104.0,,95.8,72.9
+S0329,Sample Title 329,Movie,Drama,India,1996,2021,TV-MA,131.0,,69.3,60.8
+S0330,Sample Title 330,Movie,Documentary,Spain,2024,2024,TV-14,89.0,,33.0,37.3
+S0331,Sample Title 331,TV Show,Thriller,United States,1993,2026,PG,,5.0,66.6,59.4
+S0332,Sample Title 332,Movie,Action,United States,2007,2021,TV-14,104.0,,98.0,67.2
+S0333,Sample Title 333,TV Show,Romance,United Kingdom,2020,2026,R,,6.0,81.0,68.0
+S0334,Sample Title 334,TV Show,Romance,India,2024,2024,PG,,1.0,55.8,53.0
+S0335,Sample Title 335,Movie,Thriller,United States,1995,2020,TV-14,101.0,,76.9,56.1
+S0336,Sample Title 336,Movie,Drama,India,1995,2016,R,86.0,,56.9,64.5
+S0337,Sample Title 337,Movie,Documentary,United States,2003,2021,PG-13,144.0,,47.7,55.3
+S0338,Sample Title 338,TV Show,Action,United Kingdom,2009,2017,TV-MA,,3.0,62.8,54.2
+S0339,Sample Title 339,Movie,Comedy,Japan,2024,2024,PG-13,89.0,,69.4,62.5
+S0340,Sample Title 340,TV Show,Drama,United Kingdom,1997,2019,PG-13,,4.0,39.9,47.2
+S0341,Sample Title 341,Movie,Comedy,United States,1995,2017,TV-MA,64.0,,50.8,45.1
+S0342,Sample Title 342,TV Show,Documentary,Canada,1999,2016,TV-PG,,4.0,68.2,61.3
+S0343,Sample Title 343,TV Show,Documentary,United States,2021,2021,R,,4.0,61.9,52.3
+S0344,Sample Title 344,Movie,Drama,South Korea,1991,2026,TV-MA,125.0,,73.9,54.8
+S0345,Sample Title 345,TV Show,Romance,India,2003,2017,TV-PG,,8.0,49.8,37.8
+S0346,Sample Title 346,TV Show,Family,South Korea,1994,2019,TV-PG,,4.0,78.7,62.2
+S0347,Sample Title 347,TV Show,Drama,United States,1995,2017,TV-MA,,8.0,50.2,57.7
+S0348,Sample Title 348,Movie,Family,United States,2023,2024,TV-MA,102.0,,92.6,65.4
+S0349,Sample Title 349,Movie,Drama,India,1990,2019,PG-13,84.0,,42.3,71.7
+S0350,Sample Title 350,Movie,Family,United States,2001,2026,R,116.0,,51.6,61.2
+S0351,Sample Title 351,Movie,Family,United States,2022,2022,PG,123.0,,74.3,75.2
+S0352,Sample Title 352,Movie,Drama,Japan,2011,2015,PG-13,137.0,,93.0,79.0
+S0353,Sample Title 353,Movie,Romance,Canada,1992,2021,R,113.0,,72.7,79.4
+S0354,Sample Title 354,Movie,Family,United States,2006,2022,TV-MA,125.0,,76.4,57.3
+S0355,Sample Title 355,Movie,Animation,Spain,2024,2026,R,98.0,,68.3,37.7
+S0356,Sample Title 356,Movie,Family,South Korea,2004,2025,TV-PG,94.0,,52.6,49.7
+S0357,Sample Title 357,TV Show,Action,Canada,2009,2025,R,,7.0,60.6,62.3
+S0358,Sample Title 358,TV Show,Drama,Japan,2009,2022,PG-13,,6.0,49.8,53.8
+S0359,Sample Title 359,Movie,Romance,Japan,2013,2019,TV-14,111.0,,48.8,54.4
+S0360,Sample Title 360,Movie,Action,United Kingdom,1996,2020,TV-PG,82.0,,74.0,75.2
+S0361,Sample Title 361,TV Show,Action,Japan,2020,2020,TV-MA,,4.0,51.2,56.5
+S0362,Sample Title 362,Movie,Documentary,Spain,2025,2025,TV-14,119.0,,72.8,70.0
+S0363,Sample Title 363,Movie,Action,United States,1995,2019,TV-MA,125.0,,48.5,43.4
+S0364,Sample Title 364,Movie,Drama,United States,2019,2019,TV-PG,83.0,,72.4,52.7
+S0365,Sample Title 365,Movie,Thriller,United States,2019,2019,PG-13,120.0,,60.7,71.8
+S0366,Sample Title 366,Movie,Drama,France,2016,2021,TV-PG,93.0,,89.1,71.0
+S0367,Sample Title 367,TV Show,Thriller,India,2003,2019,R,,4.0,72.9,57.2
+S0368,Sample Title 368,Movie,Romance,Japan,2006,2026,R,136.0,,86.5,63.3
+S0369,Sample Title 369,Movie,Documentary,Canada,2020,2020,R,123.0,,56.7,49.7
+S0370,Sample Title 370,TV Show,Action,France,1995,2026,TV-14,,7.0,68.8,54.6
+S0371,Sample Title 371,TV Show,Comedy,United States,2019,2022,R,,2.0,53.3,42.4
+S0372,Sample Title 372,Movie,Family,South Korea,2023,2023,PG,90.0,,61.8,44.3
+S0373,Sample Title 373,Movie,Thriller,Spain,2014,2017,TV-PG,83.0,,64.1,57.1
+S0374,Sample Title 374,Movie,Comedy,United States,2002,2023,R,89.0,,57.1,50.4
+S0375,Sample Title 375,Movie,Drama,South Korea,2010,2021,TV-PG,99.0,,49.8,62.4
+S0376,Sample Title 376,Movie,Drama,India,1991,2018,TV-PG,60.0,,46.8,53.7
+S0377,Sample Title 377,TV Show,Documentary,Japan,2023,2023,R,,6.0,32.9,47.2
+S0378,Sample Title 378,Movie,Family,India,2002,2025,PG-13,93.0,,52.2,46.8
+S0379,Sample Title 379,Movie,Thriller,United States,1992,2019,TV-MA,122.0,,77.4,63.7
+S0380,Sample Title 380,TV Show,Drama,United States,2018,2018,TV-14,,5.0,44.0,53.0
+S0381,Sample Title 381,Movie,Animation,United States,2013,2018,TV-PG,92.0,,47.5,57.8
+S0382,Sample Title 382,TV Show,Comedy,United States,2012,2026,TV-MA,,4.0,94.9,71.9
+S0383,Sample Title 383,TV Show,Animation,United Kingdom,1991,2024,PG-13,,2.0,58.5,66.0
+S0384,Sample Title 384,Movie,Comedy,India,2017,2025,PG,88.0,,72.8,62.8
+S0385,Sample Title 385,Movie,Action,United States,2012,2025,TV-14,94.0,,77.6,72.1
+S0386,Sample Title 386,TV Show,Family,Japan,2018,2018,TV-PG,,2.0,77.9,60.6
+S0387,Sample Title 387,TV Show,Comedy,Japan,2019,2019,R,,4.0,45.2,34.0
+S0388,Sample Title 388,TV Show,Thriller,United Kingdom,1997,2015,TV-MA,,4.0,64.5,61.4
+S0389,Sample Title 389,Movie,Family,Spain,1997,2015,TV-14,107.0,,43.7,56.2
+S0390,Sample Title 390,TV Show,Drama,India,2023,2025,PG,,3.0,98.0,79.3
+S0391,Sample Title 391,Movie,Drama,Canada,2009,2026,TV-PG,94.0,,44.1,53.6
+S0392,Sample Title 392,Movie,Thriller,United States,2005,2016,TV-PG,78.0,,52.3,50.4
+S0393,Sample Title 393,Movie,Comedy,South Korea,2000,2023,TV-PG,109.0,,52.4,46.3
+S0394,Sample Title 394,TV Show,Drama,France,2013,2021,TV-MA,,8.0,45.6,55.5
+S0395,Sample Title 395,Movie,Documentary,Canada,2017,2017,PG,114.0,,88.3,73.6
+S0396,Sample Title 396,Movie,Thriller,United Kingdom,1990,2025,TV-MA,105.0,,98.0,69.1
+S0397,Sample Title 397,TV Show,Comedy,United Kingdom,2009,2025,TV-MA,,7.0,60.9,67.4
+S0398,Sample Title 398,Movie,Comedy,India,2025,2025,PG,91.0,,48.2,43.7
+S0399,Sample Title 399,Movie,Romance,Japan,2000,2023,PG-13,96.0,,34.4,40.2
+S0400,Sample Title 400,Movie,Action,South Korea,2000,2019,R,96.0,,64.3,73.7
+S0401,Sample Title 401,Movie,Romance,France,2021,2024,TV-PG,107.0,,63.3,66.3
+S0402,Sample Title 402,TV Show,Documentary,India,1992,2020,TV-MA,,2.0,58.2,53.0
+S0403,Sample Title 403,TV Show,Family,United States,2004,2026,R,,1.0,71.3,64.7
+S0404,Sample Title 404,Movie,Thriller,United Kingdom,2006,2015,TV-PG,83.0,,73.9,64.6
+S0405,Sample Title 405,TV Show,Drama,United States,2018,2018,PG-13,,4.0,72.8,38.0
+S0406,Sample Title 406,TV Show,Animation,United States,1994,2026,R,,2.0,63.3,50.3
+S0407,Sample Title 407,Movie,Documentary,India,2005,2018,PG-13,87.0,,51.5,52.7
+S0408,Sample Title 408,TV Show,Drama,South Korea,1995,2018,TV-PG,,1.0,78.0,61.9
+S0409,Sample Title 409,Movie,Drama,United States,2018,2024,TV-MA,101.0,,68.2,62.9
+S0410,Sample Title 410,TV Show,Thriller,United States,2012,2017,TV-PG,,6.0,81.3,76.8
+S0411,Sample Title 411,Movie,Drama,United States,2007,2021,PG,115.0,,79.9,63.1
+S0412,Sample Title 412,Movie,Comedy,Canada,2004,2018,PG,110.0,,46.7,41.5
+S0413,Sample Title 413,Movie,Drama,Japan,1995,2017,PG-13,100.0,,46.5,53.8
+S0414,Sample Title 414,TV Show,Documentary,United States,2023,2026,R,,7.0,56.7,52.6
+S0415,Sample Title 415,Movie,Documentary,United States,2013,2017,PG-13,89.0,,52.2,52.1
+S0416,Sample Title 416,Movie,Action,United Kingdom,2001,2016,TV-14,118.0,,79.3,63.1
+S0417,Sample Title 417,Movie,Comedy,United States,2004,2023,TV-PG,104.0,,73.3,83.2
+S0418,Sample Title 418,TV Show,Drama,United Kingdom,2016,2025,R,,7.0,84.5,47.9
+S0419,Sample Title 419,Movie,Action,India,2015,2016,PG,113.0,,73.9,59.8
+S0420,Sample Title 420,TV Show,Comedy,Spain,2006,2023,TV-MA,,1.0,71.1,62.0
+S0421,Sample Title 421,Movie,Thriller,United States,2000,2021,PG,85.0,,86.0,61.7
+S0422,Sample Title 422,Movie,Drama,Japan,2013,2024,R,60.0,,75.0,71.8
+S0423,Sample Title 423,Movie,Drama,United States,2013,2016,TV-PG,117.0,,69.0,68.4
+S0424,Sample Title 424,Movie,Comedy,France,2011,2026,TV-MA,78.0,,90.2,70.2
+S0425,Sample Title 425,Movie,Documentary,France,1992,2022,R,108.0,,69.7,58.9
+S0426,Sample Title 426,TV Show,Documentary,South Korea,2007,2025,R,,2.0,63.4,57.5
+S0427,Sample Title 427,Movie,Romance,India,2012,2019,R,118.0,,55.4,54.0
+S0428,Sample Title 428,TV Show,Comedy,United States,2024,2026,TV-MA,,5.0,78.5,64.6
+S0429,Sample Title 429,Movie,Action,Canada,2008,2022,PG-13,104.0,,86.6,67.3
+S0430,Sample Title 430,TV Show,Action,South Korea,2002,2016,TV-14,,1.0,67.2,62.5
+S0431,Sample Title 431,TV Show,Drama,United States,2010,2026,R,,1.0,87.6,76.2
+S0432,Sample Title 432,TV Show,Action,India,1996,2024,TV-14,,1.0,38.4,36.2
+S0433,Sample Title 433,TV Show,Comedy,India,1993,2018,PG-13,,4.0,67.2,50.8
+S0434,Sample Title 434,TV Show,Documentary,Canada,2014,2021,R,,6.0,67.4,44.6
+S0435,Sample Title 435,Movie,Drama,Japan,2025,2025,TV-MA,121.0,,57.1,63.5
+S0436,Sample Title 436,Movie,Romance,Japan,2020,2021,PG,102.0,,98.0,76.4
+S0437,Sample Title 437,Movie,Family,Japan,2011,2026,PG,117.0,,67.0,64.7
+S0438,Sample Title 438,Movie,Drama,United States,1991,2025,TV-MA,91.0,,61.9,45.0
+S0439,Sample Title 439,TV Show,Action,India,2025,2025,TV-MA,,2.0,68.4,76.8
+S0440,Sample Title 440,Movie,Romance,United States,2006,2026,TV-PG,109.0,,38.0,41.6
+S0441,Sample Title 441,TV Show,Comedy,South Korea,2000,2020,TV-14,,4.0,56.6,57.0
+S0442,Sample Title 442,Movie,Romance,India,2022,2023,TV-PG,116.0,,82.7,74.9
+S0443,Sample Title 443,TV Show,Action,India,2016,2024,PG-13,,4.0,58.6,47.5
+S0444,Sample Title 444,Movie,Family,United States,2016,2020,PG-13,75.0,,55.6,50.1
+S0445,Sample Title 445,Movie,Family,United States,1999,2020,TV-14,141.0,,87.6,71.0
+S0446,Sample Title 446,TV Show,Drama,United Kingdom,2025,2025,R,,3.0,88.1,95.0
+S0447,Sample Title 447,TV Show,Documentary,United States,2006,2025,TV-MA,,7.0,75.8,66.8
+S0448,Sample Title 448,Movie,Action,United States,2009,2019,PG-13,76.0,,61.2,72.0
+S0449,Sample Title 449,Movie,Drama,South Korea,2017,2018,PG-13,88.0,,64.4,69.8
+S0450,Sample Title 450,Movie,Comedy,India,2013,2019,TV-MA,116.0,,55.9,58.5
+S0451,Sample Title 451,Movie,Family,India,1996,2017,PG-13,135.0,,53.1,45.0
+S0452,Sample Title 452,TV Show,Drama,India,2000,2019,R,,7.0,52.3,63.1
+S0453,Sample Title 453,TV Show,Documentary,Canada,2003,2016,PG,,2.0,58.7,42.9
+S0454,Sample Title 454,Movie,Romance,India,2024,2024,TV-MA,109.0,,52.5,68.0
+S0455,Sample Title 455,Movie,Comedy,South Korea,2015,2023,TV-PG,124.0,,44.5,51.8
+S0456,Sample Title 456,Movie,Documentary,Spain,2003,2015,TV-PG,97.0,,71.3,38.2
+S0457,Sample Title 457,TV Show,Family,Japan,2016,2021,PG,,2.0,71.5,59.1
+S0458,Sample Title 458,Movie,Documentary,India,2016,2024,TV-PG,119.0,,93.5,78.0
+S0459,Sample Title 459,TV Show,Drama,South Korea,2004,2023,PG-13,,3.0,58.0,54.0
+S0460,Sample Title 460,Movie,Drama,India,2004,2020,PG,103.0,,72.4,69.0
+S0461,Sample Title 461,Movie,Family,India,2022,2022,PG,114.0,,72.7,55.1
+S0462,Sample Title 462,Movie,Comedy,United Kingdom,2010,2026,R,95.0,,64.2,47.1
+S0463,Sample Title 463,TV Show,Action,United States,1995,2025,TV-14,,5.0,79.2,65.0
+S0464,Sample Title 464,Movie,Drama,United States,2015,2022,R,128.0,,79.6,66.1
+S0465,Sample Title 465,Movie,Documentary,India,2011,2016,TV-PG,114.0,,72.9,59.7
+S0466,Sample Title 466,TV Show,Family,United States,2008,2015,TV-PG,,8.0,64.2,69.9
+S0467,Sample Title 467,Movie,Action,India,2016,2018,PG-13,138.0,,62.6,50.5
+S0468,Sample Title 468,TV Show,Family,United Kingdom,2022,2022,TV-14,,8.0,47.5,54.2
+S0469,Sample Title 469,Movie,Comedy,Spain,2001,2025,PG,93.0,,55.9,55.8
+S0470,Sample Title 470,Movie,Action,United States,2005,2017,TV-MA,108.0,,58.7,42.4
+S0471,Sample Title 471,Movie,Animation,United Kingdom,1996,2018,TV-MA,93.0,,51.1,41.1
+S0472,Sample Title 472,Movie,Documentary,India,2013,2026,R,122.0,,74.6,63.7
+S0473,Sample Title 473,Movie,Comedy,United States,2004,2024,TV-PG,101.0,,85.9,86.5
+S0474,Sample Title 474,Movie,Animation,United States,2002,2017,TV-14,83.0,,54.4,59.7
+S0475,Sample Title 475,Movie,Documentary,United States,2015,2019,PG-13,106.0,,72.3,47.0
+S0476,Sample Title 476,Movie,Action,United States,2004,2021,TV-14,109.0,,52.5,25.6
+S0477,Sample Title 477,Movie,Family,United States,2006,2022,PG-13,126.0,,63.4,65.1
+S0478,Sample Title 478,Movie,Drama,India,2005,2026,TV-MA,114.0,,57.6,55.1
+S0479,Sample Title 479,Movie,Comedy,United Kingdom,1999,2025,R,115.0,,77.0,74.9
+S0480,Sample Title 480,Movie,Drama,United States,1994,2026,R,112.0,,57.8,48.1
+S0481,Sample Title 481,Movie,Documentary,United States,2019,2019,TV-14,101.0,,83.2,70.6
+S0482,Sample Title 482,Movie,Drama,United States,1993,2017,TV-14,89.0,,64.3,66.6
+S0483,Sample Title 483,Movie,Thriller,United Kingdom,2001,2021,PG,111.0,,58.3,52.2
+S0484,Sample Title 484,Movie,Drama,India,2014,2015,TV-14,98.0,,49.2,48.3
+S0485,Sample Title 485,Movie,Thriller,United Kingdom,1994,2019,TV-MA,142.0,,71.8,62.5
+S0486,Sample Title 486,Movie,Comedy,United States,2013,2016,TV-MA,135.0,,81.4,71.5
+S0487,Sample Title 487,Movie,Comedy,United States,2016,2026,TV-PG,119.0,,72.1,62.3
+S0488,Sample Title 488,Movie,Comedy,France,2013,2015,PG-13,113.0,,98.0,82.9
+S0489,Sample Title 489,Movie,Thriller,United States,2000,2016,TV-MA,103.0,,89.4,66.1
+S0490,Sample Title 490,Movie,Documentary,United States,1990,2017,TV-PG,77.0,,63.4,46.6
+S0491,Sample Title 491,TV Show,Comedy,United States,2021,2021,TV-MA,,3.0,63.2,76.2
+S0492,Sample Title 492,Movie,Animation,France,2001,2021,PG-13,107.0,,75.0,58.3
+S0493,Sample Title 493,Movie,Action,United Kingdom,2018,2019,TV-MA,110.0,,55.4,49.8
+S0494,Sample Title 494,Movie,Drama,United Kingdom,1997,2025,PG,115.0,,85.5,67.9
+S0495,Sample Title 495,TV Show,Animation,France,1995,2018,PG,,1.0,73.4,63.6
+S0496,Sample Title 496,Movie,Comedy,United States,2018,2021,PG,90.0,,71.8,58.8
+S0497,Sample Title 497,Movie,Drama,France,2023,2023,TV-14,90.0,,78.3,65.1
+S0498,Sample Title 498,Movie,Documentary,United States,2020,2022,TV-14,137.0,,93.8,71.9
+S0499,Sample Title 499,Movie,Drama,United Kingdom,2017,2024,TV-PG,122.0,,70.6,63.3
+S0500,Sample Title 500,Movie,Comedy,India,1998,2017,PG,96.0,,66.3,38.6
+S0501,Sample Title 501,TV Show,Thriller,India,2022,2022,TV-MA,,1.0,90.6,87.7
+S0502,Sample Title 502,TV Show,Drama,Spain,2014,2024,PG,,6.0,82.5,65.8
+S0503,Sample Title 503,TV Show,Romance,United States,1996,2025,PG,,7.0,63.2,63.7
+S0504,Sample Title 504,Movie,Family,France,1994,2022,R,115.0,,68.1,48.2
+S0505,Sample Title 505,Movie,Action,India,2021,2022,R,161.0,,70.9,57.7
+S0506,Sample Title 506,TV Show,Thriller,Japan,1999,2025,TV-MA,,7.0,73.4,57.0
+S0507,Sample Title 507,Movie,Thriller,France,2017,2022,TV-MA,120.0,,47.7,64.7
+S0508,Sample Title 508,TV Show,Family,United States,1994,2026,TV-MA,,8.0,44.9,44.9
+S0509,Sample Title 509,Movie,Comedy,Spain,2000,2016,TV-MA,94.0,,54.7,61.4
+S0510,Sample Title 510,Movie,Drama,United Kingdom,2000,2019,TV-PG,132.0,,53.5,48.2
+S0511,Sample Title 511,Movie,Action,Japan,2000,2016,R,114.0,,58.3,52.2
+S0512,Sample Title 512,TV Show,Action,United States,2014,2016,PG,,6.0,77.5,62.7
+S0513,Sample Title 513,Movie,Drama,United Kingdom,2022,2022,TV-14,120.0,,65.5,71.0
+S0514,Sample Title 514,Movie,Action,Japan,2022,2022,TV-PG,147.0,,70.9,44.9
+S0515,Sample Title 515,Movie,Drama,India,2016,2019,TV-14,61.0,,49.6,40.5
+S0516,Sample Title 516,Movie,Family,United States,1997,2020,TV-PG,138.0,,61.1,40.0
+S0517,Sample Title 517,Movie,Comedy,United States,2024,2024,TV-MA,60.0,,76.8,54.8
+S0518,Sample Title 518,TV Show,Drama,Canada,2009,2026,TV-MA,,6.0,76.9,57.3
+S0519,Sample Title 519,Movie,Drama,United States,2009,2025,TV-MA,105.0,,57.1,41.2
+S0520,Sample Title 520,TV Show,Comedy,Japan,2015,2019,PG,,4.0,70.4,55.1
+S0521,Sample Title 521,TV Show,Comedy,France,2017,2018,TV-14,,6.0,98.0,56.0
+S0522,Sample Title 522,Movie,Drama,United States,2024,2024,PG-13,130.0,,67.7,51.3
+S0523,Sample Title 523,Movie,Comedy,United States,2010,2016,PG-13,113.0,,57.6,66.7
+S0524,Sample Title 524,Movie,Drama,Japan,2011,2021,PG,118.0,,65.4,63.1
+S0525,Sample Title 525,Movie,Comedy,United States,2016,2020,PG-13,96.0,,69.4,62.9
+S0526,Sample Title 526,Movie,Documentary,United Kingdom,1999,2017,TV-MA,64.0,,65.7,50.5
+S0527,Sample Title 527,TV Show,Comedy,Japan,2001,2022,PG-13,,6.0,67.5,46.6
+S0528,Sample Title 528,TV Show,Comedy,United Kingdom,2012,2018,TV-14,,7.0,46.3,40.6
+S0529,Sample Title 529,TV Show,Drama,India,1992,2017,PG,,3.0,53.6,53.7
+S0530,Sample Title 530,Movie,Drama,Japan,2001,2022,PG,61.0,,65.8,67.4
+S0531,Sample Title 531,TV Show,Drama,United Kingdom,2015,2017,TV-MA,,5.0,65.5,67.6
+S0532,Sample Title 532,TV Show,Thriller,United States,2025,2025,PG,,5.0,59.5,62.5
+S0533,Sample Title 533,Movie,Family,United Kingdom,2008,2016,TV-MA,70.0,,65.3,52.7
+S0534,Sample Title 534,Movie,Family,Spain,2004,2020,R,106.0,,68.9,61.2
+S0535,Sample Title 535,Movie,Action,Japan,2005,2024,PG-13,114.0,,81.3,63.7
+S0536,Sample Title 536,Movie,Action,India,2014,2017,TV-14,74.0,,66.5,58.1
+S0537,Sample Title 537,Movie,Comedy,India,2009,2024,PG-13,122.0,,74.0,81.6
+S0538,Sample Title 538,Movie,Romance,United States,1990,2023,TV-14,118.0,,59.9,41.1
+S0539,Sample Title 539,Movie,Romance,United States,2009,2025,PG,93.0,,76.6,62.4
+S0540,Sample Title 540,TV Show,Romance,United States,2004,2017,TV-PG,,4.0,73.6,74.0
+S0541,Sample Title 541,TV Show,Animation,France,2015,2023,PG,,1.0,81.0,53.3
+S0542,Sample Title 542,Movie,Documentary,United States,2021,2026,PG-13,98.0,,78.7,59.6
+S0543,Sample Title 543,TV Show,Romance,Canada,2024,2024,R,,4.0,76.8,59.8
+S0544,Sample Title 544,TV Show,Romance,United States,2011,2017,PG-13,,4.0,66.5,57.9
+S0545,Sample Title 545,Movie,Comedy,United States,2003,2024,PG,113.0,,71.7,47.9
+S0546,Sample Title 546,Movie,Family,India,2005,2016,R,110.0,,84.0,73.2
+S0547,Sample Title 547,Movie,Drama,India,1996,2022,PG-13,99.0,,58.2,62.2
+S0548,Sample Title 548,Movie,Family,South Korea,2023,2023,PG-13,111.0,,58.6,60.9
+S0549,Sample Title 549,TV Show,Romance,France,2020,2021,PG-13,,4.0,70.7,54.0
+S0550,Sample Title 550,Movie,Drama,Canada,2020,2021,R,103.0,,74.2,64.2
+S0551,Sample Title 551,Movie,Thriller,United States,2001,2015,PG,112.0,,55.6,46.9
+S0552,Sample Title 552,Movie,Drama,South Korea,2001,2021,PG-13,101.0,,66.9,57.1
+S0553,Sample Title 553,Movie,Romance,United States,2020,2026,PG,91.0,,66.6,79.4
+S0554,Sample Title 554,TV Show,Romance,Spain,2009,2020,PG,,4.0,34.8,46.5
+S0555,Sample Title 555,Movie,Action,India,2015,2018,PG-13,93.0,,64.7,48.4
+S0556,Sample Title 556,Movie,Animation,India,2007,2026,TV-PG,113.0,,65.6,61.1
+S0557,Sample Title 557,Movie,Drama,United States,2005,2016,TV-14,106.0,,65.6,47.4
+S0558,Sample Title 558,Movie,Comedy,United States,2012,2020,TV-PG,98.0,,89.2,59.3
+S0559,Sample Title 559,Movie,Documentary,United States,2019,2021,TV-14,98.0,,49.8,43.0
+S0560,Sample Title 560,Movie,Drama,Spain,2002,2020,R,94.0,,55.6,51.0
+S0561,Sample Title 561,Movie,Documentary,South Korea,2019,2026,TV-14,69.0,,28.8,51.4
+S0562,Sample Title 562,Movie,Comedy,France,1998,2020,PG-13,113.0,,60.8,62.6
+S0563,Sample Title 563,TV Show,Documentary,United States,2004,2026,PG-13,,5.0,62.1,62.7
+S0564,Sample Title 564,Movie,Documentary,United Kingdom,2022,2022,PG,124.0,,60.4,47.3
+S0565,Sample Title 565,Movie,Animation,United States,2024,2024,TV-MA,93.0,,84.6,63.2
+S0566,Sample Title 566,Movie,Comedy,United Kingdom,2023,2023,TV-PG,147.0,,80.9,68.9
+S0567,Sample Title 567,TV Show,Animation,India,2001,2017,TV-PG,,1.0,69.2,55.5
+S0568,Sample Title 568,Movie,Documentary,United States,2020,2020,R,86.0,,62.4,55.6
+S0569,Sample Title 569,Movie,Comedy,United Kingdom,2023,2023,R,83.0,,83.4,71.5
+S0570,Sample Title 570,Movie,Action,United States,2025,2025,PG,67.0,,67.7,57.3
+S0571,Sample Title 571,Movie,Documentary,India,1990,2022,TV-14,139.0,,55.7,57.1
+S0572,Sample Title 572,TV Show,Comedy,Japan,2016,2016,PG,,3.0,42.3,63.4
+S0573,Sample Title 573,Movie,Action,United States,2025,2025,TV-14,118.0,,61.4,56.1
+S0574,Sample Title 574,TV Show,Drama,Spain,2017,2026,PG,,6.0,79.3,76.3
+S0575,Sample Title 575,TV Show,Comedy,India,1998,2015,TV-14,,8.0,98.0,79.1
+S0576,Sample Title 576,Movie,Action,Canada,2017,2020,PG,97.0,,68.9,47.8
+S0577,Sample Title 577,TV Show,Documentary,Japan,1993,2020,PG,,4.0,56.5,45.5
+S0578,Sample Title 578,Movie,Romance,Japan,2007,2025,TV-14,137.0,,50.2,45.1
+S0579,Sample Title 579,TV Show,Comedy,Japan,2012,2018,R,,5.0,76.3,56.6
+S0580,Sample Title 580,Movie,Family,Canada,2006,2020,PG-13,153.0,,41.5,47.9
+S0581,Sample Title 581,Movie,Romance,United Kingdom,2015,2023,TV-14,110.0,,76.3,69.9
+S0582,Sample Title 582,Movie,Family,United States,1998,2015,R,96.0,,80.3,77.4
+S0583,Sample Title 583,Movie,Romance,United States,2011,2024,TV-PG,92.0,,74.5,66.3
+S0584,Sample Title 584,Movie,Drama,United Kingdom,2013,2024,TV-MA,64.0,,64.7,55.1
+S0585,Sample Title 585,TV Show,Action,United States,2012,2023,TV-PG,,5.0,76.5,45.7
+S0586,Sample Title 586,Movie,Drama,United States,2000,2022,TV-PG,130.0,,70.6,62.4
+S0587,Sample Title 587,Movie,Romance,United States,2000,2023,R,118.0,,56.3,55.6
+S0588,Sample Title 588,Movie,Action,United Kingdom,1999,2024,R,105.0,,95.8,74.8
+S0589,Sample Title 589,Movie,Comedy,United States,2006,2025,PG-13,83.0,,62.7,77.2
+S0590,Sample Title 590,Movie,Family,United Kingdom,2011,2020,TV-MA,110.0,,79.6,77.0
+S0591,Sample Title 591,TV Show,Drama,South Korea,2003,2020,R,,7.0,31.7,51.3
+S0592,Sample Title 592,Movie,Action,Canada,2004,2022,PG,114.0,,87.1,60.5
+S0593,Sample Title 593,Movie,Thriller,United States,2000,2017,TV-14,109.0,,90.0,65.9
+S0594,Sample Title 594,Movie,Drama,United Kingdom,1997,2025,PG,87.0,,68.4,59.9
+S0595,Sample Title 595,Movie,Action,United Kingdom,2013,2024,PG,124.0,,76.4,57.4
+S0596,Sample Title 596,Movie,Romance,India,2019,2022,PG,60.0,,76.4,68.9
+S0597,Sample Title 597,TV Show,Drama,Japan,2000,2018,PG-13,,4.0,58.4,59.5
+S0598,Sample Title 598,Movie,Action,United States,2020,2020,PG-13,162.0,,76.2,54.5
+S0599,Sample Title 599,TV Show,Comedy,France,2010,2020,PG-13,,1.0,55.9,65.9
+S0600,Sample Title 600,Movie,Thriller,United States,1996,2022,TV-PG,100.0,,58.9,57.4
+S0601,Sample Title 601,Movie,Drama,Canada,2003,2024,TV-PG,105.0,,84.9,52.6
+S0602,Sample Title 602,TV Show,Family,United Kingdom,1990,2023,PG-13,,4.0,82.6,66.7
+S0603,Sample Title 603,TV Show,Animation,United States,1991,2026,TV-PG,,5.0,57.4,58.4
+S0604,Sample Title 604,TV Show,Drama,South Korea,2002,2026,R,,3.0,57.0,64.4
+S0605,Sample Title 605,TV Show,Comedy,United States,2006,2023,PG-13,,2.0,58.3,53.2
+S0606,Sample Title 606,TV Show,Action,South Korea,2018,2019,TV-MA,,6.0,79.0,73.0
+S0607,Sample Title 607,TV Show,Thriller,United Kingdom,1994,2022,R,,8.0,53.0,55.5
+S0608,Sample Title 608,Movie,Documentary,United States,2020,2020,R,175.0,,73.4,51.2
+S0609,Sample Title 609,TV Show,Drama,United States,1998,2022,TV-PG,,4.0,79.2,52.9
+S0610,Sample Title 610,Movie,Drama,South Korea,1994,2024,PG,109.0,,66.7,70.1
+S0611,Sample Title 611,Movie,Family,United States,2015,2019,TV-MA,67.0,,83.2,78.2
+S0612,Sample Title 612,Movie,Documentary,Spain,2017,2021,R,93.0,,63.4,61.4
+S0613,Sample Title 613,TV Show,Animation,South Korea,2011,2015,PG,,8.0,64.8,72.6
+S0614,Sample Title 614,TV Show,Documentary,Japan,1994,2023,PG-13,,3.0,53.3,63.5
+S0615,Sample Title 615,Movie,Family,United States,1994,2020,PG-13,60.0,,83.3,73.6
+S0616,Sample Title 616,TV Show,Drama,Japan,2004,2020,PG,,4.0,56.5,47.2
+S0617,Sample Title 617,TV Show,Drama,France,2006,2021,R,,2.0,73.2,78.5
+S0618,Sample Title 618,Movie,Family,United States,2025,2025,PG,106.0,,66.9,64.9
+S0619,Sample Title 619,Movie,Family,India,2000,2022,PG-13,98.0,,52.2,50.0
+S0620,Sample Title 620,Movie,Comedy,United States,1996,2023,TV-14,64.0,,58.9,50.5
+S0621,Sample Title 621,TV Show,Comedy,India,2024,2024,R,,1.0,88.7,72.2
+S0622,Sample Title 622,Movie,Documentary,South Korea,1995,2016,TV-PG,120.0,,71.0,46.9
+S0623,Sample Title 623,TV Show,Documentary,India,1990,2019,R,,4.0,52.9,60.1
+S0624,Sample Title 624,Movie,Drama,United Kingdom,2005,2017,PG,130.0,,72.6,54.1
+S0625,Sample Title 625,TV Show,Animation,United States,2004,2019,TV-MA,,3.0,65.8,62.9
+S0626,Sample Title 626,Movie,Comedy,United States,2012,2022,TV-PG,130.0,,98.0,69.4
+S0627,Sample Title 627,TV Show,Thriller,United States,2021,2021,TV-14,,3.0,72.3,60.2
+S0628,Sample Title 628,Movie,Drama,Canada,2023,2023,TV-PG,119.0,,62.3,51.2
+S0629,Sample Title 629,Movie,Drama,United Kingdom,2000,2017,PG-13,116.0,,89.3,68.7
+S0630,Sample Title 630,TV Show,Thriller,India,2025,2025,TV-PG,,6.0,40.4,65.2
+S0631,Sample Title 631,TV Show,Comedy,South Korea,2012,2023,TV-PG,,7.0,69.4,73.7
+S0632,Sample Title 632,TV Show,Thriller,United States,1992,2018,PG,,3.0,97.9,77.2
+S0633,Sample Title 633,Movie,Drama,United States,2023,2023,TV-PG,89.0,,66.3,59.6
+S0634,Sample Title 634,Movie,Family,United States,1994,2016,R,102.0,,42.0,56.5
+S0635,Sample Title 635,Movie,Thriller,France,2011,2016,TV-PG,114.0,,62.1,68.1
+S0636,Sample Title 636,Movie,Animation,Japan,2018,2026,TV-14,112.0,,89.8,62.9
+S0637,Sample Title 637,Movie,Drama,United Kingdom,1998,2024,TV-MA,130.0,,73.6,62.4
+S0638,Sample Title 638,TV Show,Comedy,United States,1999,2016,R,,8.0,55.4,38.5
+S0639,Sample Title 639,TV Show,Comedy,United States,2007,2018,PG,,3.0,57.7,66.1
+S0640,Sample Title 640,TV Show,Action,United Kingdom,2021,2021,PG,,3.0,59.6,75.4
+S0641,Sample Title 641,TV Show,Comedy,India,1998,2019,R,,7.0,73.4,63.8
+S0642,Sample Title 642,TV Show,Drama,Spain,2013,2018,R,,4.0,88.1,50.5
+S0643,Sample Title 643,Movie,Comedy,South Korea,2006,2018,R,112.0,,83.8,73.2
+S0644,Sample Title 644,Movie,Comedy,India,1994,2021,TV-PG,60.0,,74.8,55.5
+S0645,Sample Title 645,Movie,Documentary,South Korea,2015,2017,TV-PG,158.0,,48.0,45.6
+S0646,Sample Title 646,TV Show,Drama,France,2019,2025,TV-MA,,7.0,48.1,57.3
+S0647,Sample Title 647,Movie,Comedy,India,2010,2023,R,92.0,,76.0,66.5
+S0648,Sample Title 648,Movie,Action,Japan,1996,2024,PG-13,147.0,,47.8,47.1
+S0649,Sample Title 649,Movie,Documentary,Spain,1995,2017,PG,97.0,,64.6,53.2
+S0650,Sample Title 650,Movie,Comedy,United States,2005,2023,R,108.0,,72.6,63.8
+S0651,Sample Title 651,Movie,Action,Spain,2008,2025,TV-PG,94.0,,50.9,49.2
+S0652,Sample Title 652,TV Show,Romance,United States,2009,2017,PG-13,,2.0,52.6,43.7
+S0653,Sample Title 653,Movie,Comedy,Japan,1998,2024,PG,103.0,,66.6,57.0
+S0654,Sample Title 654,Movie,Action,South Korea,2008,2019,TV-MA,108.0,,75.6,67.1
+S0655,Sample Title 655,TV Show,Family,United Kingdom,2000,2024,TV-PG,,5.0,83.9,66.2
+S0656,Sample Title 656,Movie,Action,India,2014,2020,TV-MA,118.0,,77.1,52.0
+S0657,Sample Title 657,TV Show,Animation,United Kingdom,2018,2024,PG-13,,2.0,69.1,70.0
+S0658,Sample Title 658,Movie,Romance,United States,2013,2016,TV-PG,129.0,,56.8,30.9
+S0659,Sample Title 659,Movie,Drama,United States,1990,2019,TV-PG,161.0,,51.9,49.3
+S0660,Sample Title 660,Movie,Documentary,United States,2025,2025,PG-13,112.0,,60.3,51.6
+S0661,Sample Title 661,Movie,Thriller,United Kingdom,1990,2017,PG-13,108.0,,74.1,64.7
+S0662,Sample Title 662,TV Show,Family,India,2025,2025,TV-MA,,2.0,73.0,67.9
+S0663,Sample Title 663,Movie,Documentary,United States,1991,2019,TV-PG,134.0,,36.5,56.6
+S0664,Sample Title 664,Movie,Drama,Spain,2008,2016,TV-MA,92.0,,56.2,48.9
+S0665,Sample Title 665,Movie,Action,India,1993,2023,TV-MA,99.0,,86.1,74.0
+S0666,Sample Title 666,TV Show,Drama,India,1993,2021,PG-13,,6.0,69.2,62.9
+S0667,Sample Title 667,TV Show,Thriller,India,2014,2024,TV-MA,,8.0,46.7,35.6
+S0668,Sample Title 668,TV Show,Action,United States,2016,2023,TV-MA,,3.0,98.0,91.2
+S0669,Sample Title 669,Movie,Thriller,South Korea,1994,2016,R,104.0,,67.6,47.5
+S0670,Sample Title 670,Movie,Animation,India,2025,2025,PG,144.0,,73.8,67.0
+S0671,Sample Title 671,Movie,Action,United States,2001,2020,TV-14,117.0,,74.0,66.8
+S0672,Sample Title 672,Movie,Action,France,2001,2020,PG,85.0,,62.5,60.6
+S0673,Sample Title 673,TV Show,Thriller,Canada,2000,2017,R,,1.0,57.1,51.2
+S0674,Sample Title 674,TV Show,Romance,Japan,2006,2024,TV-14,,7.0,98.0,81.5
+S0675,Sample Title 675,Movie,Animation,Canada,1996,2021,PG,130.0,,83.0,53.3
+S0676,Sample Title 676,Movie,Drama,Spain,2005,2023,R,106.0,,80.3,65.5
+S0677,Sample Title 677,TV Show,Action,India,1997,2016,PG,,4.0,76.6,59.4
+S0678,Sample Title 678,Movie,Drama,United Kingdom,1991,2024,TV-MA,130.0,,53.0,47.8
+S0679,Sample Title 679,Movie,Animation,United Kingdom,2003,2017,TV-14,83.0,,87.2,73.1
+S0680,Sample Title 680,Movie,Thriller,United States,2014,2020,TV-14,114.0,,55.4,64.6
+S0681,Sample Title 681,Movie,Documentary,United States,2017,2020,PG-13,155.0,,72.2,59.4
+S0682,Sample Title 682,Movie,Drama,United States,2002,2024,TV-PG,110.0,,43.4,56.6
+S0683,Sample Title 683,Movie,Comedy,Japan,2001,2018,PG,88.0,,37.4,47.3
+S0684,Sample Title 684,Movie,Thriller,South Korea,2018,2018,R,114.0,,72.8,54.7
+S0685,Sample Title 685,Movie,Drama,South Korea,2014,2019,R,95.0,,55.9,52.8
+S0686,Sample Title 686,Movie,Drama,United States,2019,2019,TV-PG,74.0,,38.2,44.5
+S0687,Sample Title 687,Movie,Animation,United States,2022,2022,PG-13,120.0,,76.1,58.0
+S0688,Sample Title 688,TV Show,Romance,India,2019,2019,TV-14,,1.0,98.0,78.0
+S0689,Sample Title 689,TV Show,Drama,United Kingdom,2023,2023,TV-MA,,1.0,88.8,72.1
+S0690,Sample Title 690,Movie,Comedy,Spain,2004,2020,TV-14,97.0,,64.1,44.5
+S0691,Sample Title 691,Movie,Family,Canada,2004,2019,R,84.0,,68.1,45.8
+S0692,Sample Title 692,TV Show,Thriller,Spain,2001,2019,PG-13,,2.0,81.3,70.4
+S0693,Sample Title 693,Movie,Action,Canada,1998,2023,PG-13,93.0,,84.8,60.8
+S0694,Sample Title 694,Movie,Comedy,France,2016,2017,PG-13,83.0,,62.8,61.0
+S0695,Sample Title 695,TV Show,Comedy,India,2015,2025,TV-PG,,6.0,68.5,67.9
+S0696,Sample Title 696,Movie,Drama,United States,2018,2024,TV-PG,115.0,,72.5,51.2
+S0697,Sample Title 697,TV Show,Thriller,United States,1996,2017,TV-MA,,1.0,76.3,51.6
+S0698,Sample Title 698,Movie,Drama,India,2007,2018,TV-MA,124.0,,66.0,74.8
+S0699,Sample Title 699,Movie,Drama,United States,1997,2017,TV-14,122.0,,66.2,63.0
+S0700,Sample Title 700,Movie,Thriller,United States,2022,2022,TV-PG,96.0,,88.7,66.1
+S0701,Sample Title 701,Movie,Family,France,1999,2019,PG-13,111.0,,86.1,60.3
+S0702,Sample Title 702,Movie,Thriller,United States,1995,2016,TV-PG,99.0,,75.2,59.2
+S0703,Sample Title 703,Movie,Documentary,France,2010,2015,R,115.0,,93.8,61.5
+S0704,Sample Title 704,TV Show,Documentary,South Korea,2021,2021,R,,1.0,62.2,65.9
+S0705,Sample Title 705,Movie,Documentary,Japan,2022,2023,TV-14,97.0,,92.3,64.5
+S0706,Sample Title 706,Movie,Comedy,Japan,1993,2018,PG-13,76.0,,76.1,74.1
+S0707,Sample Title 707,TV Show,Action,India,2001,2025,TV-MA,,5.0,98.0,70.5
+S0708,Sample Title 708,TV Show,Documentary,Japan,1995,2019,R,,4.0,50.1,43.2
+S0709,Sample Title 709,Movie,Action,United States,2001,2025,TV-14,63.0,,57.7,52.1
+S0710,Sample Title 710,Movie,Animation,Spain,2009,2017,TV-14,116.0,,74.3,39.8
+S0711,Sample Title 711,TV Show,Family,United States,2000,2021,TV-MA,,5.0,74.0,62.2
+S0712,Sample Title 712,Movie,Drama,United States,1992,2024,PG,161.0,,97.3,72.3
+S0713,Sample Title 713,TV Show,Documentary,Japan,2008,2015,TV-PG,,8.0,58.0,63.5
+S0714,Sample Title 714,TV Show,Drama,Japan,1991,2026,PG-13,,2.0,81.6,49.7
+S0715,Sample Title 715,TV Show,Comedy,India,1998,2019,R,,1.0,85.4,78.9
+S0716,Sample Title 716,Movie,Comedy,United Kingdom,1990,2020,TV-PG,110.0,,78.6,72.8
+S0717,Sample Title 717,Movie,Drama,United States,1993,2022,R,109.0,,53.6,65.4
+S0718,Sample Title 718,Movie,Romance,Japan,2005,2022,R,87.0,,89.1,69.6
+S0719,Sample Title 719,Movie,Documentary,United States,2020,2020,PG-13,101.0,,86.4,78.0
+S0720,Sample Title 720,TV Show,Animation,United States,2017,2025,R,,8.0,77.0,51.4
+S0721,Sample Title 721,Movie,Drama,United States,1993,2022,R,125.0,,71.1,68.4
+S0722,Sample Title 722,Movie,Drama,India,1991,2026,PG,88.0,,71.4,55.2
+S0723,Sample Title 723,Movie,Documentary,India,2002,2020,R,104.0,,66.8,45.2
+S0724,Sample Title 724,TV Show,Drama,India,2013,2022,R,,3.0,77.6,54.8
+S0725,Sample Title 725,Movie,Comedy,United States,2016,2020,TV-MA,92.0,,68.5,60.9
+S0726,Sample Title 726,Movie,Family,United States,2019,2025,TV-PG,99.0,,55.3,47.5
+S0727,Sample Title 727,Movie,Drama,United Kingdom,2002,2024,TV-PG,105.0,,52.3,56.9
+S0728,Sample Title 728,Movie,Drama,United States,1996,2025,TV-14,116.0,,56.7,39.2
+S0729,Sample Title 729,Movie,Action,Japan,1990,2021,TV-14,137.0,,71.3,42.9
+S0730,Sample Title 730,Movie,Documentary,France,1995,2024,TV-PG,121.0,,67.6,72.8
+S0731,Sample Title 731,Movie,Action,India,1992,2019,TV-14,126.0,,71.2,70.2
+S0732,Sample Title 732,Movie,Comedy,Spain,2020,2020,PG,137.0,,75.5,54.5
+S0733,Sample Title 733,Movie,Romance,United States,1999,2024,PG,118.0,,58.6,56.3
+S0734,Sample Title 734,Movie,Drama,United States,2019,2019,TV-PG,104.0,,90.0,79.7
+S0735,Sample Title 735,Movie,Documentary,Japan,2009,2023,TV-MA,127.0,,64.0,62.6
+S0736,Sample Title 736,TV Show,Thriller,South Korea,2009,2015,PG-13,,1.0,61.5,59.0
+S0737,Sample Title 737,Movie,Animation,Canada,2006,2021,R,119.0,,75.2,73.7
+S0738,Sample Title 738,Movie,Comedy,United States,2019,2020,TV-PG,73.0,,40.5,41.6
+S0739,Sample Title 739,Movie,Action,South Korea,1991,2020,TV-14,86.0,,56.1,55.5
+S0740,Sample Title 740,Movie,Drama,India,1993,2020,TV-14,99.0,,82.7,67.1
+S0741,Sample Title 741,Movie,Drama,United States,2005,2020,TV-14,122.0,,41.9,46.4
+S0742,Sample Title 742,Movie,Drama,United States,2004,2019,PG,105.0,,84.8,64.7
+S0743,Sample Title 743,TV Show,Thriller,France,2009,2020,TV-PG,,8.0,90.7,71.5
+S0744,Sample Title 744,Movie,Comedy,United States,2016,2021,TV-MA,134.0,,62.5,58.4
+S0745,Sample Title 745,Movie,Thriller,Canada,2011,2024,TV-14,131.0,,72.4,53.1
+S0746,Sample Title 746,Movie,Drama,United Kingdom,1999,2021,TV-14,132.0,,84.8,75.4
+S0747,Sample Title 747,Movie,Animation,South Korea,2001,2022,TV-PG,82.0,,61.0,48.7
+S0748,Sample Title 748,Movie,Romance,Japan,2017,2025,PG-13,116.0,,81.0,64.5
+S0749,Sample Title 749,TV Show,Drama,Canada,1997,2026,TV-14,,5.0,57.9,53.4
+S0750,Sample Title 750,TV Show,Drama,United States,2008,2016,TV-14,,8.0,60.8,60.6
+S0751,Sample Title 751,Movie,Drama,United States,2009,2023,R,99.0,,56.0,36.1
+S0752,Sample Title 752,Movie,Animation,United Kingdom,2017,2017,PG-13,134.0,,73.1,70.9
+S0753,Sample Title 753,Movie,Comedy,India,2015,2017,TV-MA,115.0,,85.4,62.3
+S0754,Sample Title 754,Movie,Action,United States,2006,2024,PG,149.0,,65.2,70.3
+S0755,Sample Title 755,TV Show,Documentary,United States,2001,2015,PG-13,,1.0,48.9,47.7
+S0756,Sample Title 756,Movie,Romance,India,2003,2025,TV-14,159.0,,51.8,52.9
+S0757,Sample Title 757,Movie,Documentary,United States,2004,2024,PG,109.0,,73.9,80.5
+S0758,Sample Title 758,TV Show,Action,United States,1997,2026,PG,,3.0,95.7,70.6
+S0759,Sample Title 759,Movie,Family,Spain,2012,2023,TV-MA,77.0,,73.9,74.4
+S0760,Sample Title 760,Movie,Drama,United States,1997,2025,TV-MA,129.0,,62.2,58.3
+S0761,Sample Title 761,TV Show,Romance,France,2013,2016,TV-MA,,2.0,79.5,69.5
+S0762,Sample Title 762,Movie,Drama,France,2017,2025,PG,91.0,,64.4,59.6
+S0763,Sample Title 763,Movie,Documentary,United States,2024,2024,R,133.0,,62.3,65.7
+S0764,Sample Title 764,Movie,Animation,Japan,1994,2018,PG,130.0,,53.6,48.0
+S0765,Sample Title 765,TV Show,Thriller,United Kingdom,2017,2017,R,,6.0,89.1,61.2
+S0766,Sample Title 766,Movie,Thriller,Japan,1993,2019,PG-13,97.0,,29.9,37.7
+S0767,Sample Title 767,Movie,Comedy,United States,2002,2023,R,104.0,,80.0,66.9
+S0768,Sample Title 768,Movie,Documentary,United States,1996,2018,PG,104.0,,61.0,55.5
+S0769,Sample Title 769,Movie,Comedy,United States,1995,2024,PG-13,122.0,,61.8,64.2
+S0770,Sample Title 770,Movie,Action,United Kingdom,1996,2022,TV-PG,139.0,,93.4,83.8
+S0771,Sample Title 771,Movie,Documentary,France,1991,2022,TV-PG,113.0,,57.3,47.0
+S0772,Sample Title 772,Movie,Comedy,Japan,2019,2026,PG,148.0,,57.8,49.4
+S0773,Sample Title 773,Movie,Comedy,Japan,1992,2020,TV-PG,125.0,,66.0,46.8
+S0774,Sample Title 774,TV Show,Comedy,France,2004,2019,PG-13,,2.0,74.2,81.7
+S0775,Sample Title 775,Movie,Comedy,Japan,2015,2026,TV-MA,123.0,,61.4,60.4
+S0776,Sample Title 776,TV Show,Drama,United States,2025,2025,PG-13,,6.0,44.4,54.3
+S0777,Sample Title 777,Movie,Animation,Canada,2020,2022,PG,149.0,,55.0,42.7
+S0778,Sample Title 778,Movie,Action,India,1994,2018,PG,131.0,,87.2,69.2
+S0779,Sample Title 779,TV Show,Drama,United States,2025,2025,PG-13,,1.0,69.1,65.7
+S0780,Sample Title 780,TV Show,Thriller,India,2013,2017,TV-14,,6.0,74.8,61.4
+S0781,Sample Title 781,Movie,Romance,Spain,1996,2017,PG-13,118.0,,64.1,68.5
+S0782,Sample Title 782,TV Show,Comedy,United States,2006,2017,PG,,7.0,58.1,77.0
+S0783,Sample Title 783,Movie,Drama,India,2023,2023,TV-MA,115.0,,93.2,63.4
+S0784,Sample Title 784,Movie,Drama,United States,2004,2015,TV-14,115.0,,65.2,50.1
+S0785,Sample Title 785,TV Show,Drama,United States,1996,2022,TV-14,,1.0,61.3,49.7
+S0786,Sample Title 786,Movie,Romance,United States,2021,2026,PG,98.0,,84.4,82.4
+S0787,Sample Title 787,TV Show,Family,Japan,2024,2024,PG-13,,8.0,57.2,65.1
+S0788,Sample Title 788,Movie,Drama,Canada,2025,2025,TV-MA,108.0,,59.1,55.4
+S0789,Sample Title 789,TV Show,Thriller,United States,2024,2024,TV-14,,4.0,68.2,61.0
+S0790,Sample Title 790,Movie,Drama,United States,2021,2025,TV-MA,100.0,,68.0,53.3
+S0791,Sample Title 791,Movie,Action,United States,2006,2015,PG-13,106.0,,71.9,70.4
+S0792,Sample Title 792,Movie,Thriller,United States,1996,2023,TV-PG,86.0,,98.0,70.7
+S0793,Sample Title 793,Movie,Comedy,United Kingdom,2012,2023,R,121.0,,73.0,60.5
+S0794,Sample Title 794,Movie,Drama,Japan,1997,2017,TV-PG,135.0,,32.3,50.0
+S0795,Sample Title 795,Movie,Action,Japan,2007,2023,PG,141.0,,72.9,61.1
+S0796,Sample Title 796,Movie,Family,India,2013,2017,TV-PG,109.0,,68.6,58.8
+S0797,Sample Title 797,Movie,Comedy,United Kingdom,2024,2024,TV-14,118.0,,68.7,61.0
+S0798,Sample Title 798,Movie,Drama,United States,2000,2024,TV-PG,102.0,,71.7,69.4
+S0799,Sample Title 799,TV Show,Drama,United States,1999,2026,TV-14,,7.0,67.6,75.2
+S0800,Sample Title 800,TV Show,Action,Spain,2016,2018,PG-13,,5.0,67.2,65.5
